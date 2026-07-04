@@ -1,0 +1,3 @@
+# Never commit API keys — the key lives in $HOME, not here, but guard anyway.
+.zai_key
+*.key
